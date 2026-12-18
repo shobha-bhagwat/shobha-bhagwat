@@ -9,7 +9,7 @@
 ---
 ## Hello 👋
 
-I am Shobha - I lead the Transport Data Team at Gojek. Previously I worked as a product analyst at Microsoft. I love digging into data to solve the mysteries of user pain points and how to improve their product experience. I have 9+ years of experience working in the data ecosystem - data analyst, data engineer, business intelligence engineer, product analyst - you name it!
+I am Shobha - I am part of Ops Analytics Team at LinkedIn. Previously I led the Merchandising Analytics Team at Target. Before that I have worked at Gojek, Microsoft, Walmart, Morgan Stanley & Nomura across the data stack as a data engineer / data scientist / ML engineer / Analytics Leader etc. I love digging into data to solve the mysteries of user pain points and how to improve their product experience. I have 15+ years of experience working in the data ecosystem and 6+ years in data leadership leading global teams.
 
 # Specialities🥇
 
@@ -29,11 +29,9 @@ I am Shobha - I lead the Transport Data Team at Gojek. Previously I worked as a 
 >Docker, Git, Azure, VScode, Vim, Sublime Text, Excel, Jira, Avocado, Airflow, Autosys, Control-M, Tivoli, Mixpanel, Braze 
 
 # Currently Learning🎯
->👉 Building recommender systems
+>👉 Building AI systems
 
->👉 Julia Programming Language for analytics
-
->👉 Spark Programming
+>👉 AI data security
 
 
 # Looking to Collaborate on 👯
